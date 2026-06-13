@@ -1,0 +1,14 @@
+spring:
+  application:
+    name:democodeslide
+  datasource:
+    url: jdbc:postgresql://localhost:5432/test_code
+    username: postgres
+    password: 1234
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
